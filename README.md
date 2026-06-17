@@ -1,0 +1,1 @@
+#This repository provides insight and Interpretation of the charts analyzed from IOTB TECH Hospital record. The charts are subdivided into six parts. The patients analysis; Medical conditions analysis; Revenue billing analysis; Admission analysis; Test result analysis; and Medical Analysis. 
